@@ -24,7 +24,10 @@ const testi = [
   ["kavetasDarbaDienas(10, 13, 3, [11])", () => k.kavetasDarbaDienas(10, 13, 3, [11]), 2],
   ["kavetasDarbaDienas(10, 13, 3, [12])", () => k.kavetasDarbaDienas(10, 13, 3, [12]), 1],
   ["kavetasDarbaDienas(10, 13, 3, [12, 12])", () => k.kavetasDarbaDienas(10, 13, 3, [12, 12]), 1],
-  ["kavetasDarbaDienas(1, 365)", () => k.kavetasDarbaDienas(1, 365), 312]
+  ["kavetasDarbaDienas(1, 365)", () => k.kavetasDarbaDienas(1, 365), 312],
+  // T4
+  ["maksaCenti(80, true)", () => k.maksaCenti(80, true), 300],
+  ["maksaCenti(80)", () => k.maksaCenti(80), 500]
 ];
 
 let ok = 0;
